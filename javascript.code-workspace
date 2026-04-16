@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Qrbites"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "QRBites Web"
+	}
+}
